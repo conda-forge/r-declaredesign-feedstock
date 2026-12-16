@@ -3,7 +3,7 @@
 
 package:
   name: r-declaredesign
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e335ffe72ca6afc9877be329b06d70b7f90bbb5a59c86e309f2ea0fbf9c630aa
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
